@@ -1,0 +1,29 @@
+{
+  "findings": [
+    {
+      "id": "SEC-SECRET-AWS",
+      "severity": "high",
+      "component": "tests/test_duke.py",
+      "evidence": "pattern match at line 324 (value redacted)",
+      "reproduction": "scan tests/test_duke.py with pattern SEC-SECRET-AWS",
+      "remediation": "remove secret from source; rotate it; use a secret manager / env vars",
+      "verification_status": "UNVERIFIED"
+    },
+    {
+      "id": "SEC-SECRET-AWS",
+      "severity": "high",
+      "component": "tests/test_duke.py",
+      "evidence": "pattern match at line 327 (value redacted)",
+      "reproduction": "scan tests/test_duke.py with pattern SEC-SECRET-AWS",
+      "remediation": "remove secret from source; rotate it; use a secret manager / env vars",
+      "verification_status": "UNVERIFIED"
+    }
+  ],
+  "finding_count": 2,
+  "external_scanners": {
+    "trivy": "NOT_AVAILABLE",
+    "cosign": "NOT_AVAILABLE",
+    "opa": "NOT_AVAILABLE"
+  },
+  "sbom_component_count": 46
+}

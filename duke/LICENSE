@@ -1,0 +1,13 @@
+DUKE — Dynamic Universal Knowledge Engine
+
+Copyright © 2026 Devin B. Royal. All Rights Reserved.
+
+Proprietary software. No part of this software may be copied, distributed,
+modified, or used outside the authorization of the copyright holder.
+JAVA1KIND™ is a commercial brand of Devin B. Royal.
+
+Third-party components: none. DUKE's kernel uses only the Python
+standard library. The Ed25519 implementation in duke/core/crypto.py is
+an original implementation of RFC 8032 (public specification).
+
+Copyright © 2026 Devin B. Royal. All Rights Reserved.

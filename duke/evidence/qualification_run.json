@@ -1,0 +1,90 @@
+{
+  "benchmarks": {
+    "discovery_duke_repo": {
+      "operation": "repository_discovery",
+      "root": "/home/hatch/workspace/duke",
+      "files": 58,
+      "runs_s": [
+        0.0016,
+        0.0011,
+        0.001
+      ],
+      "median_s": 0.0011
+    },
+    "memory_search": {
+      "operation": "memory_search",
+      "queries": 20,
+      "total_hits": 24,
+      "total_s": 0.0069,
+      "avg_ms": 0.34
+    }
+  },
+  "disaster_recovery": {
+    "backup": {
+      "source": "/tmp/duke_v2.db",
+      "backup": "/tmp/drill/drill-backup.db",
+      "size": 204800
+    },
+    "restore_validation": {
+      "audit_chain_valid": true,
+      "tasks": 1,
+      "memory_records": 2,
+      "evidence": 7
+    },
+    "drill_result": "PASS"
+  },
+  "gates": {
+    "gates": {
+      "A": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "B": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "C": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "D": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "E": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "F": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "G": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "H": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "I": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "J": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "K": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      },
+      "L": {
+        "status": "BLOCKED",
+        "basis": "not evaluated"
+      }
+    },
+    "verdict": "EVIDENCE_PACKAGE_COMPLETE_NOT_CERTIFIED",
+    "note": "Independent security assessment and production qualification are external and owner-gated; this package is evidence, not certification."
+  }
+}

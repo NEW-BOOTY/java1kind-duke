@@ -1,0 +1,12 @@
+{
+  "slug": "duke",
+  "host": "duke.java1kind.xyz",
+  "url": "https://duke.java1kind.xyz/",
+  "worker": "j1k-duke",
+  "d1_name": "j1k-duke",
+  "d1_id": "909c6537-cd93-4f57-a452-060d9d43cefd",
+  "route_id": "db6cb3506d6d4b7dab7133688630c724",
+  "pattern": "duke.java1kind.xyz/*",
+  "dns_id": "99e5a607cdb623b833348e7cd3052a9c",
+  "dns_type": "AAAA"
+}

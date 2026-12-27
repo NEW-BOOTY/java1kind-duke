@@ -1,0 +1,10 @@
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
+name = "j1k-duke"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "j1k-duke"
+database_id = "909c6537-cd93-4f57-a452-060d9d43cefd"
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
